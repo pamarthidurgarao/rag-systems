@@ -1,0 +1,5 @@
+env/Lib/site-packages/_distutils_hack/__init__.py
+env/**
+**/env/**
+env
+env/Lib/site-packages/anyio/_core/__pycache__/__init__.cpython-311.pyc
